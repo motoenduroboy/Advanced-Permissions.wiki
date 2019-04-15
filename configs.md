@@ -1,8 +1,9 @@
 # Configs
-**WARNING: 
-Make sure you give the user or usergroups all default permission ([Permissions](https://en.scpslgame.com/index.php/Docs:Permissions))
-And add the user or usergroups to the `server_command_whitelist` ([Whitelist](https://github.com/Grover-c13/Smod2/wiki/Config-additions#administration--gameplay))
-<br>The plugin will work but the user won't be able to do anything without the user having the permissions as this plugin passes the query down the chain**
+**NOTES:<br> 
+If you want to only use this addon to manage permissions make sure you give the user or usergroups all default permissions ([Permissions](https://en.scpslgame.com/index.php/Docs:Permissions))<br>
+If you do not want to use the remote admin permissions system in this addon give the user or usergroups the `AP_RM_*` permissions and use the inbuilt system<br>
+If you do not trust this addon and/or you want an extra layer of security for your server only give the user or usergroup the permissions they need in the inbuilt system and then use this addon as a fine tune<br>
+If you want to use the command permissions, add the user or usergroups to the `server_command_whitelist` ([Whitelist](https://github.com/Grover-c13/Smod2/wiki/Config-additions#administration--gameplay))**
 
 ## General
 Config Option | Value Type | Description
