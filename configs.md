@@ -2,7 +2,7 @@
 **WARNING: 
 Make sure you give the user or usergroups all default permission ([Permissions](https://en.scpslgame.com/index.php/Docs:Permissions))
 And add the user or usergroups to the `server_command_whitelist` ([Whitelist](https://github.com/Grover-c13/Smod2/wiki/Config-additions#administration--gameplay))
-<br>this is because the plugin will not work without the user having the permissions as this plugin passes the query down the chain if the user has permission**
+<br>The plugin will work but the user won't be able to do anything without the user having the permissions as this plugin passes the query down the chain**
 
 ## General
 Config Option | Value Type | Description
