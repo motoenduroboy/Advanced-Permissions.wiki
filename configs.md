@@ -69,3 +69,34 @@ AP_RM_DOORS_DESTROY_ALL_LISTED | List | Gives a user or usergroup access to dest
 AP_RM_DOORS_DESTROY_ALL_NOT_LISTED | List | Gives a user or usergroup access to destroy all doors not listed in remote admin
 AP_RM_DOORS_DESTROY_SINGLE | List | Gives a user or usergroup access to destroy a single door.
 AP_RM_DOORS_TELEPORT| List | Gives a user or usergroup access to teleport to a door.
+### Player Management
+Config Option | Value Type | Description
+--- | :---: | :------:
+AP_RM_PLAYER_MUTE | List | Gives a user or usergroup access to mute a player
+AP_RM_PLAYER_MUTE_INTERCOM | List | Gives a user or usergroup access to mute a player on the intercom
+### Server Events
+Config Option | Value Type | Description
+--- | :---: | :------:
+AP_RM_RESPAWN_MIF | List | Gives a user or usergroup access to respawn MIF
+AP_RM_RESPAWN_CI | List | Gives a user or usergroup access to respawn CI
+AP_RM_RESTART_ROUND | List | Gives a user or usergroup access to restart the round
+AP_RM_FORCE_START | List | Gives a user or usergroup access to force start a round
+AP_RM_KICK_UNCONNECTED | List | Gives a user or usergroup access to kick unconnected users
+AP_RM_INTERCOM_TIMEOUT | List | Gives a user or usergroup access to timeout the Intercom
+AP_RM_INTERCOMM_RESET | List | Gives a user or usergroup access to reset the Intercom
+AP_RM_DETONATION_START | List | Gives a user or usergroup access to start the detonation of the nuke
+AP_RM_DETONATION_CANCEL | List | Gives a user or usergroup access to cancel the detonation of the nuke
+AP_RM_DETONATION_INSTANT | List | Gives a user or usergroup access to detonate the nuke
+### Server Configs
+Config Option | Value Type | Description
+--- | :---: | :------:
+AP_RM_SETCONFIG_FRIENDLY_FIRE | List | Gives a user or usergroup access to toggle friendly fire
+AP_RM_SETCONFIG_SPAWNPROTECT_DISABLE | List | Gives a user or usergroup access to toggle spawn protection
+AP_RM_SETCONFIG_PLAYERLIST_TITLE | List | Gives a user or usergroup access to change the player list title
+AP_RM_SETCONFIG_PDREFRESH_EXIT | List | Gives a user or usergroup access to change the PD REFRESH EXIT config (What is this? I forgot)
+AP_RM_SETCONFIG_SPAWNPROTECT_TIME | List | Gives a user or usergroup access to change the spawn protection time
+### Commands
+Config Option | Value Type | Description
+--- | :---: | :------:
+AP_COMMANDS_* | List | Gives a user or usergroup access to all commands
+AP_COMMANDS | Dictionary (Command:[List]) | Gives a user or usergroup access to all commands <br>Example: `AP_COMMANDS: bc:[76561198113146854]`<br>Command Name **MUST** be lowercase |
