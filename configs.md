@@ -5,6 +5,21 @@ If you do not want to use the remote admin permissions system in this addon give
 If you do not trust this addon and/or you want an extra layer of security for your server only give the user or usergroup the permissions they need in the inbuilt system and then use this addon as a fine tune<br>
 If you want to use the command permissions, add the user or usergroups to the `server_command_whitelist` ([Whitelist](https://github.com/Grover-c13/Smod2/wiki/Config-additions#administration--gameplay))**
 
+## Index
+* [General](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#general)
+* [Remote Admin Permissions](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#remote-admin-permissions)
+  * [Player Info](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#player-info)
+  * [Kick and Ban](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#kick-and-ban)
+  * [Forceclass](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#forceclass)
+  * [Give](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#give)
+  * [Admin Tools](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#admin-tools)
+  * [Door Management](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#door-management)
+  * [Player Management](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#player-management)
+  * [Server Events](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#server-events)
+  * [Server Configs](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#server-configs)
+* [Commands](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#commands)
+* [Hierarchy](https://github.com/motoenduroboy/Advanced-Permissions/wiki/configs#hierarchy)
+
 ## General
 Config Option | Value Type | Description
 --- | :---: | :------:
@@ -105,4 +120,9 @@ AP_RM_SETCONFIG_SPAWNPROTECT_TIME | List | Gives a user or usergroup access to c
 Config Option | Value Type | Description
 --- | :---: | :------:
 AP_COMMANDS_* | List | Gives a user or usergroup access to all commands
-AP_COMMANDS | Dictionary (Command:[List]) | Gives a user or usergroup access to certain commands <br>Example: `AP_COMMANDS: bc:[76561198113146854]`<br>Command Name **MUST** be lowercase |
+AP_COMMANDS | Dictionary (Command:[List]) | Gives a user or usergroup access to certain commands <br>Example: `AP_COMMANDS: bc:[76561198113146854\| admin],roundlock:[owner\|76561198113146854]`<br>Command Name **MUST** be lowercase |
+### Hierarchy
+Config Option | Value Type | Description
+--- | :---: | :------:
+AP_HIERARCHY_ENABLE | Bool | Enables the hierarchy feature
+AP_HIERARCHY | Dictionary | Specifies the hierarchy order (the lowest number is the highest role eg owner would be 1 and admin would be 2), if the role is not in the dictionary its default value is 100 
