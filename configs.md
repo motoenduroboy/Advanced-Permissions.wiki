@@ -122,6 +122,7 @@ Config Option | Value Type | Description
 AP_COMMANDS_* | List | Gives a user or usergroup access to all commands
 AP_COMMANDS | Dictionary (Command:[List]) | Gives a user or usergroup access to certain commands <br>Example: `AP_COMMANDS: bc:[76561198113146854\| admin],roundlock:[owner\|76561198113146854]`<br>Command Name **MUST** be lowercase |
 ### Hierarchy
+Hierarchy only works for remote admin
 Config Option | Value Type | Description
 --- | :---: | :------:
 AP_HIERARCHY_ENABLE | Bool | Enables the hierarchy feature
